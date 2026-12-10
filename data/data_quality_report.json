@@ -5249,22 +5249,6 @@
    }
   },
   {
-   "productId": 639446,
-   "productName": "Charizard ex Special Collection Case",
-   "productType": null,
-   "groupId": 2374,
-   "setName": "Miscellaneous Cards & Products",
-   "confidence": "low",
-   "attemptedPackCount": null,
-   "packCountSource": null,
-   "attemptedPromo": null,
-   "promoSource": "none",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"639446\": <count>",
-    "promo": "add to config/promo_overrides.json as \"2374:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
    "productId": 237105,
    "productName": "Checklane 2 Mini-Pack Blister [Dragonite]",
    "productType": null,
@@ -5518,6 +5502,198 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"650397\": <count>",
     "promo": "add to config/promo_overrides.json as \"2374:Booster Bundle\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738008,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738008\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738007,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738007\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738010,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738010\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738009,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738009\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738012,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738012\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738011,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738011\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 738000,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738000\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737995,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737995\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737997,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737997\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737998,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737998\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737999,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737999\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737996,
+   "productName": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
+   "productType": "ETB",
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 9,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737996\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -27041,22 +27217,6 @@
    }
   },
   {
-   "productId": 610741,
-   "productName": "Costco Pokemon Evolving Skies Elite Trainer Box and Tin",
-   "productType": "ETB",
-   "groupId": 2374,
-   "setName": "Miscellaneous Cards & Products",
-   "confidence": "medium",
-   "attemptedPackCount": 8,
-   "packCountSource": "parsed",
-   "attemptedPromo": "Eevee",
-   "promoSource": "auto",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"610741\": <count>",
-    "promo": "add to config/promo_overrides.json as \"2374:ETB\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
    "productId": 636740,
    "productName": "Costco Pokemon Prismatic Evolutions 2-Pack Trainer Box and Booster Bundle",
    "productType": "Booster Bundle",
@@ -27742,22 +27902,6 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"98527\": <count>",
     "promo": "add to config/promo_overrides.json as \"1413:Booster Box\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
-   "productId": 276601,
-   "productName": "Plasma Storm Sleeved Booster Pack Art Bundle [Set of 4]",
-   "productType": "Sleeved Booster Pack",
-   "groupId": 1413,
-   "setName": "Plasma Storm",
-   "confidence": "medium",
-   "attemptedPackCount": 1,
-   "packCountSource": "static",
-   "attemptedPromo": null,
-   "promoSource": "none",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"276601\": <count>",
-    "promo": "add to config/promo_overrides.json as \"1413:Sleeved Booster Pack\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -34673,5 +34817,5 @@
    }
   }
  ],
- "count": 2167
+ "count": 2176
 }
