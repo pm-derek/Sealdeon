@@ -625,22 +625,6 @@
    }
   },
   {
-   "productId": 244726,
-   "productName": "Celebrations Collection [Pikachu V-UNION]",
-   "productType": null,
-   "groupId": 2867,
-   "setName": "Celebrations",
-   "confidence": "low",
-   "attemptedPackCount": 4,
-   "packCountSource": "parsed",
-   "attemptedPromo": "Pikachu V-UNION",
-   "promoSource": "unresolved",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"244726\": <count>",
-    "promo": "add to config/promo_overrides.json as \"2867:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
    "productId": 244727,
    "productName": "Celebrations Collector Chest",
    "productType": null,
@@ -734,6 +718,38 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"251895\": <count>",
     "promo": "add to config/promo_overrides.json as \"2867:ETB Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 244726,
+   "productName": "Celebrations Pikachu V-Union Collection",
+   "productType": null,
+   "groupId": 2867,
+   "setName": "Celebrations",
+   "confidence": "low",
+   "attemptedPackCount": 4,
+   "packCountSource": "parsed",
+   "attemptedPromo": "Pikachu V-UNION",
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"244726\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2867:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 737917,
+   "productName": "Celebrations Pikachu V-Union Collection Case",
+   "productType": null,
+   "groupId": 2867,
+   "setName": "Celebrations",
+   "confidence": "low",
+   "attemptedPackCount": null,
+   "packCountSource": null,
+   "attemptedPromo": "Pikachu V-UNION",
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"737917\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2867:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -28673,6 +28689,22 @@
    }
   },
   {
+   "productId": 738013,
+   "productName": "Unified Minds Sleeved Booster Pack",
+   "productType": "Sleeved Booster Pack",
+   "groupId": 2464,
+   "setName": "SM - Unified Minds",
+   "confidence": "medium",
+   "attemptedPackCount": 1,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "none",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"738013\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2464:Sleeved Booster Pack\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
    "productId": 276586,
    "productName": "Unified Minds Sleeved Booster Pack Art Bundle [Set of 4]",
    "productType": "Sleeved Booster Pack",
@@ -34817,5 +34849,5 @@
    }
   }
  ],
- "count": 2176
+ "count": 2178
 }
