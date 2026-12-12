@@ -30225,22 +30225,6 @@
    }
   },
   {
-   "productId": 635011,
-   "productName": "Prismatic Evolution Booster Bundle Display Case",
-   "productType": "Booster Bundle Case",
-   "groupId": 23821,
-   "setName": "SV: Prismatic Evolutions",
-   "confidence": "medium",
-   "attemptedPackCount": 60,
-   "packCountSource": "static",
-   "attemptedPromo": null,
-   "promoSource": "none",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"635011\": <count>",
-    "promo": "add to config/promo_overrides.json as \"23821:Booster Bundle Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
    "productId": 678555,
    "productName": "Prismatic Evolutions Booster Bundle + Surprise Box Bundle (Sam's Club)",
    "productType": "Booster Bundle",
@@ -30258,7 +30242,7 @@
   },
   {
    "productId": 615027,
-   "productName": "Prismatic Evolutions Booster Bundle Case",
+   "productName": "Prismatic Evolutions Booster Bundle Display Case",
    "productType": "Booster Bundle Case",
    "groupId": 23821,
    "setName": "SV: Prismatic Evolutions",
@@ -30366,22 +30350,6 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"600697\": <count>",
     "promo": "add to config/promo_overrides.json as \"23821:PKC ETB Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
-   "productId": 617807,
-   "productName": "Prismatic Evolutions Sleeved Booster Pack Art Bundle [Set of 4]",
-   "productType": "Sleeved Booster Pack",
-   "groupId": 23821,
-   "setName": "SV: Prismatic Evolutions",
-   "confidence": "medium",
-   "attemptedPackCount": 1,
-   "packCountSource": "static",
-   "attemptedPromo": null,
-   "promoSource": "none",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"617807\": <count>",
-    "promo": "add to config/promo_overrides.json as \"23821:Sleeved Booster Pack\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -30578,7 +30546,7 @@
   },
   {
    "productId": 665643,
-   "productName": "Shrouded Fable 3 Pack Blister Case",
+   "productName": "Shrouded Fable 3-Pack Blister Case",
    "productType": null,
    "groupId": 23529,
    "setName": "SV: Shrouded Fable",
@@ -30594,7 +30562,7 @@
   },
   {
    "productId": 553007,
-   "productName": "Shrouded Fable 3 Pack Blister [Pecharunt]",
+   "productName": "Shrouded Fable 3-Pack Blister [Pecharunt]",
    "productType": "3-Pack Blister",
    "groupId": 23529,
    "setName": "SV: Shrouded Fable",
@@ -30606,22 +30574,6 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"553007\": <count>",
     "promo": "add to config/promo_overrides.json as \"23529:3-Pack Blister\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
-   }
-  },
-  {
-   "productId": 635736,
-   "productName": "Shrouded Fable Booster Bundle Case",
-   "productType": "Booster Bundle Case",
-   "groupId": 23529,
-   "setName": "SV: Shrouded Fable",
-   "confidence": "medium",
-   "attemptedPackCount": 60,
-   "packCountSource": "static",
-   "attemptedPromo": null,
-   "promoSource": "none",
-   "howToFix": {
-    "packCount": "add to config/packcount_overrides.json as \"635736\": <count>",
-    "promo": "add to config/promo_overrides.json as \"23529:Booster Bundle Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -34849,5 +34801,5 @@
    }
   }
  ],
- "count": 2178
+ "count": 2175
 }
