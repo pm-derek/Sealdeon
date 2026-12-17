@@ -8129,6 +8129,22 @@
    }
   },
   {
+   "productId": 739092,
+   "productName": "Mega Rayquaza ex Premium Tournament Collection",
+   "productType": null,
+   "groupId": 2374,
+   "setName": "Miscellaneous Cards & Products",
+   "confidence": "low",
+   "attemptedPackCount": 8,
+   "packCountSource": "parsed",
+   "attemptedPromo": "Mega Rayquaza",
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739092\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2374:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
    "productId": 654212,
    "productName": "Mega Venusaur ex Premium Collection",
    "productType": "Premium Collection",
@@ -18237,6 +18253,38 @@
    "promoSource": "unresolved",
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"230087\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2701:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 739089,
+   "productName": "Vivid Voltage Premium Checklane Blister [Chandelure Line]",
+   "productType": null,
+   "groupId": 2701,
+   "setName": "SWSH04: Vivid Voltage",
+   "confidence": "low",
+   "attemptedPackCount": 1,
+   "packCountSource": "parsed",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739089\": <count>",
+    "promo": "add to config/promo_overrides.json as \"2701:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 739090,
+   "productName": "Vivid Voltage Premium Checklane Blister [Luxray Line]",
+   "productType": null,
+   "groupId": 2701,
+   "setName": "SWSH04: Vivid Voltage",
+   "confidence": "low",
+   "attemptedPackCount": 1,
+   "packCountSource": "parsed",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739090\": <count>",
     "promo": "add to config/promo_overrides.json as \"2701:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
@@ -34833,5 +34881,5 @@
    }
   }
  ],
- "count": 2177
+ "count": 2180
 }
