@@ -3937,6 +3937,22 @@
    }
   },
   {
+   "productId": 739399,
+   "productName": "Pitch Black Fun Pack",
+   "productType": null,
+   "groupId": 24688,
+   "setName": "ME05: Pitch Black",
+   "confidence": "low",
+   "attemptedPackCount": null,
+   "packCountSource": null,
+   "attemptedPromo": null,
+   "promoSource": "none",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739399\": <count>",
+    "promo": "add to config/promo_overrides.json as \"24688:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
    "productId": 692949,
    "productName": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
    "productType": "PKC ETB",
@@ -34881,5 +34897,5 @@
    }
   }
  ],
- "count": 2180
+ "count": 2181
 }
