@@ -2865,6 +2865,38 @@
    }
   },
   {
+   "productId": 739644,
+   "productName": "HeartGold & SoulSilver Ho-oh Poster Pack Box",
+   "productType": null,
+   "groupId": 1402,
+   "setName": "HeartGold SoulSilver",
+   "confidence": "low",
+   "attemptedPackCount": 2,
+   "packCountSource": "parsed",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739644\": <count>",
+    "promo": "add to config/promo_overrides.json as \"1402:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 739645,
+   "productName": "HeartGold & SoulSilver Lugia Poster Pack Box",
+   "productType": null,
+   "groupId": 1402,
+   "setName": "HeartGold SoulSilver",
+   "confidence": "low",
+   "attemptedPackCount": 2,
+   "packCountSource": "parsed",
+   "attemptedPromo": null,
+   "promoSource": "unresolved",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"739645\": <count>",
+    "promo": "add to config/promo_overrides.json as \"1402:None\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
    "productId": 545766,
    "productName": "Hidden Fates Booster Pack Art Bundle [Set of 4]",
    "productType": null,
@@ -34897,5 +34929,5 @@
    }
   }
  ],
- "count": 2181
+ "count": 2183
 }
