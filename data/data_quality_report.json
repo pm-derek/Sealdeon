@@ -29922,7 +29922,7 @@
   },
   {
    "productId": 594269,
-   "productName": "Surging Sparks Booster Bundle Case (LGS)",
+   "productName": "Surging Sparks Booster Bundle Case",
    "productType": "Booster Bundle Case",
    "groupId": 23651,
    "setName": "SV08: Surging Sparks",
@@ -30369,6 +30369,22 @@
    }
   },
   {
+   "productId": 740066,
+   "productName": "Prismatic Evolutions Booster Bundle Case",
+   "productType": "Booster Bundle Case",
+   "groupId": 23821,
+   "setName": "SV: Prismatic Evolutions",
+   "confidence": "medium",
+   "attemptedPackCount": 60,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "none",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"740066\": <count>",
+    "promo": "add to config/promo_overrides.json as \"23821:Booster Bundle Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
    "productId": 615027,
    "productName": "Prismatic Evolutions Booster Bundle Display Case",
    "productType": "Booster Bundle Case",
@@ -30702,6 +30718,22 @@
    "howToFix": {
     "packCount": "add to config/packcount_overrides.json as \"553007\": <count>",
     "promo": "add to config/promo_overrides.json as \"23529:3-Pack Blister\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
+   }
+  },
+  {
+   "productId": 635736,
+   "productName": "Shrouded Fable Booster Bundle Case",
+   "productType": "Booster Bundle Case",
+   "groupId": 23529,
+   "setName": "SV: Shrouded Fable",
+   "confidence": "medium",
+   "attemptedPackCount": 60,
+   "packCountSource": "static",
+   "attemptedPromo": null,
+   "promoSource": "none",
+   "howToFix": {
+    "packCount": "add to config/packcount_overrides.json as \"635736\": <count>",
+    "promo": "add to config/promo_overrides.json as \"23529:Booster Bundle Case\": {\"productId\": <promoProductId>, \"cardName\": \"...\"}"
    }
   },
   {
@@ -34929,5 +34961,5 @@
    }
   }
  ],
- "count": 2183
+ "count": 2185
 }
